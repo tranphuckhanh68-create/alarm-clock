@@ -1,0 +1,275 @@
+/* Tự sinh từ tokens.json bằng build.mjs. Đừng sửa tay. */
+:root {
+  /* palette */
+  --ac-white-0: #ffffff;
+  --ac-white-100: #fffefa;
+  --ac-white-200: #bfbfbf;
+  --ac-white-300: #868686;
+  --ac-white-400: #737373;
+  --ac-white-500: #545454;
+  --ac-white-600: #363636;
+  --ac-white-700: #1b1b1b;
+  --ac-white-800: #050505;
+  --ac-white-900: #000000;
+  --ac-neutral-50: #fafaf9;
+  --ac-neutral-100: #f5f5f4;
+  --ac-neutral-150: #eeedec;
+  --ac-neutral-200: #e7e5e4;
+  --ac-neutral-300: #d6d3d1;
+  --ac-neutral-400: #a8a29e;
+  --ac-neutral-500: #78716c;
+  --ac-neutral-600: #57534e;
+  --ac-neutral-700: #44403c;
+  --ac-neutral-800: #292524;
+  --ac-neutral-900: #1c1917;
+  --ac-brand-50: #fff7ee;
+  --ac-brand-100: #feeed7;
+  --ac-brand-200: #fcd8ae;
+  --ac-brand-300: #fbbc7c;
+  --ac-brand-400: #f9964a;
+  --ac-brand-500: #f7792e;
+  --ac-brand-600: #e87126;
+  --ac-brand-700: #c05c1f;
+  --ac-brand-800: #994217;
+  --ac-brand-900: #7b3118;
+  --ac-yellow-50: #fefbec;
+  --ac-yellow-100: #fdf4ca;
+  --ac-yellow-200: #f9d55f;
+  --ac-yellow-300: #f8c242;
+  --ac-yellow-400: #f2a131;
+  --ac-yellow-500: #d77b25;
+  --ac-yellow-600: #b2571d;
+  --ac-yellow-700: #914319;
+  --ac-yellow-800: #773817;
+  --ac-red-200: #f7a1a1;
+  --ac-red-500: #ef4444;
+  --ac-green-500: #1db957;
+  --ac-green-600: #16a34a;
+
+  /* dimension */
+  --ac-root-0: 0px;
+  --ac-root-2: 2px;
+  --ac-root-4: 4px;
+  --ac-root-6: 6px;
+  --ac-root-8: 8px;
+  --ac-root-12: 12px;
+  --ac-root-16: 16px;
+  --ac-root-20: 20px;
+  --ac-root-24: 24px;
+  --ac-root-28: 28px;
+  --ac-root-32: 32px;
+  --ac-root-40: 40px;
+  --ac-root-48: 48px;
+  --ac-root-64: 64px;
+  --ac-root-80: 80px;
+  --ac-gap-margin-4: var(--ac-root-4);
+  --ac-gap-margin-8: var(--ac-root-8);
+  --ac-gap-margin-12: var(--ac-root-12);
+  --ac-gap-margin-16: var(--ac-root-16);
+  --ac-gap-margin-20: var(--ac-root-20);
+  --ac-gap-margin-24: var(--ac-root-24);
+  --ac-gap-margin-32: var(--ac-root-32);
+  --ac-gap-margin-40: var(--ac-root-40);
+  --ac-gap-margin-48: var(--ac-root-48);
+  --ac-gap-margin-64: var(--ac-root-64);
+  --ac-gap-margin-80: var(--ac-root-80);
+  --ac-corner-radius-4: var(--ac-root-4);
+  --ac-corner-radius-6: var(--ac-root-6);
+  --ac-corner-radius-8: var(--ac-root-8);
+  --ac-corner-radius-12: var(--ac-root-12);
+  --ac-corner-radius-16: var(--ac-root-16);
+  --ac-corner-radius-20: var(--ac-root-20);
+  --ac-corner-radius-24: var(--ac-root-24);
+  --ac-corner-radius-28: var(--ac-root-28);
+  --ac-corner-radius-32: var(--ac-root-32);
+  --ac-corner-radius-full: 9999px;
+  --ac-border-1: 1px;
+  --ac-border-2: 2px;
+  --ac-opacity-3: 0.03;
+  --ac-opacity-5: 0.05;
+  --ac-opacity-10: 0.1;
+  --ac-opacity-20: 0.2;
+  --ac-opacity-30: 0.3;
+  --ac-opacity-40: 0.4;
+  --ac-opacity-50: 0.5;
+  --ac-opacity-60: 0.6;
+  --ac-opacity-70: 0.7;
+  --ac-opacity-80: 0.8;
+  --ac-layout-ios-width: 390px;
+  --ac-layout-ios-height: 844px;
+  --ac-layout-ios-safe-area-top: 47px;
+  --ac-layout-ios-safe-area-bottom: 34px;
+  --ac-layout-ios-margin: 16px;
+
+  /* typography */
+  --ac-font-quicksand-font-family: Quicksand;
+  --ac-font-quicksand-fw-bold: 700;
+  --ac-font-quicksand-fw-semibold: 600;
+  --ac-font-quicksand-fw-medium: 500;
+  --ac-font-quicksand-fw-regular: 400;
+  --ac-font-sf-pro-font-family: "SF Pro";
+  --ac-font-sf-pro-fw-bold: 700;
+  --ac-font-sf-pro-fw-semibold: 600;
+  --ac-font-sf-pro-fw-medium: 500;
+  --ac-font-sf-pro-fw-regular: 400;
+  --ac-letter-spacing-0: 0px;
+  --ac-letter-spacing-0-5: 0.5px;
+  --ac-font-inter-font-family: Inter;
+  --ac-font-inter-fw-bold-2: 700;
+  --ac-font-inter-fw-regular: 400;
+  --ac-font-inter-fw-medium: 500;
+  --ac-font-inter-fw-exb-italic: 700;
+  --ac-line-height-10: 16px;
+  --ac-line-height-12: 18px;
+  --ac-line-height-14: 20px;
+  --ac-line-height-16: 24px;
+  --ac-line-height-18: 26px;
+  --ac-line-height-20: 28px;
+  --ac-line-height-24: 32px;
+  --ac-line-height-28: 36px;
+  --ac-line-height-32: 40px;
+  --ac-line-height-36: 44px;
+  --ac-line-height-40: 48px;
+  --ac-line-height-44: 52px;
+  --ac-line-height-48: 56px;
+  --ac-line-height-64: 72px;
+  --ac-line-height-88: 96px;
+  --ac-line-height-108: 108px;
+  --ac-font-size-10: 10px;
+  --ac-font-size-11: 11px;
+  --ac-font-size-12: 12px;
+  --ac-font-size-14: 14px;
+  --ac-font-size-16: 16px;
+  --ac-font-size-18: 18px;
+  --ac-font-size-20: 20px;
+  --ac-font-size-24: 24px;
+  --ac-font-size-28: 28px;
+  --ac-font-size-32: 32px;
+  --ac-font-size-34: 34px;
+  --ac-font-size-36: 36px;
+  --ac-font-size-40: 40px;
+  --ac-font-size-54: 54px;
+  --ac-font-size-72: 72px;
+  --ac-font-size-90: 90px;
+
+  /* semantic */
+  --ac-surface-neutral-primary: var(--ac-neutral-100);
+  --ac-surface-neutral-second: #ffffffb3;
+  --ac-surface-neutral-tertiary: var(--ac-white-0);
+  --ac-surface-neutral-overlay: #86868633;
+  --ac-surface-neutral-inverse: var(--ac-neutral-900);
+  --ac-surface-brand-primary: var(--ac-brand-500);
+  --ac-surface-brand-secondary: var(--ac-brand-50);
+  --ac-surface-brand-tertiary: var(--ac-brand-100);
+  --ac-surface-brand-brand-overlay: #f7792ea3;
+  --ac-surface-brand-brand-overlay-accent: #f7792e0d;
+  --ac-surface-alpha-primary: #ffffffcc;
+  --ac-surface-alpha-tertiary: #ffffff99;
+  --ac-surface-alpha-strong: #ffffff80;
+  --ac-surface-alpha-hilight: #ffffff66;
+  --ac-surface-alpha-muse: #00000008;
+  --ac-text-primary: var(--ac-neutral-900);
+  --ac-text-secondary: var(--ac-neutral-500);
+  --ac-text-tertiary: var(--ac-neutral-400);
+  --ac-text-brand-primary: var(--ac-brand-500);
+  --ac-text-brand-secondary: var(--ac-yellow-300);
+  --ac-text-placeholder: var(--ac-neutral-200);
+  --ac-text-invese: var(--ac-white-0);
+  --ac-icon-primary: var(--ac-neutral-900);
+  --ac-icon-secondary: var(--ac-neutral-500);
+  --ac-icon-tertiary: var(--ac-neutral-400);
+  --ac-icon-brand-primary: var(--ac-brand-500);
+  --ac-icon-brand-tertiary: var(--ac-yellow-300);
+  --ac-icon-invese: var(--ac-white-0);
+  --ac-stroke-neutral-primary: var(--ac-neutral-100);
+  --ac-stroke-neutral-secondary: var(--ac-neutral-50);
+  --ac-stroke-neutral-tertiary: var(--ac-neutral-150);
+  --ac-stroke-neutral-light: var(--ac-white-0);
+  --ac-stroke-neutral-bottom-sheet: #bfbfbf33;
+  --ac-stroke-brand-primary: var(--ac-brand-500);
+  --ac-stroke-brand-secondary: var(--ac-brand-400);
+  --ac-state-danger-secondary: var(--ac-brand-50);
+  --ac-state-danger: var(--ac-red-500);
+  --ac-state-success: var(--ac-green-500);
+
+  /* component */
+  --ac-cta-surface-primary: var(--ac-surface-brand-primary);
+  --ac-cta-surface-secondary: var(--ac-surface-brand-secondary);
+  --ac-cta-surface-disabled: #ffffffb3;
+  --ac-cta-text-icon-on-primary: var(--ac-white-0);
+  --ac-cta-text-icon-secondary: var(--ac-text-brand-primary);
+  --ac-cta-text-icon-disabled: var(--ac-text-tertiary);
+  --ac-cta-stroke-secondary: var(--ac-stroke-brand-primary);
+  --ac-card-surface: var(--ac-white-100);
+  --ac-card-stroke: var(--ac-stroke-neutral-tertiary);
+  --ac-chip-surface-default: var(--ac-white-100);
+  --ac-chip-surface-selected: var(--ac-surface-brand-secondary);
+  --ac-chip-stroke-default: var(--ac-stroke-neutral-tertiary);
+  --ac-chip-stroke-selected: var(--ac-stroke-brand-primary);
+  --ac-chip-text-default: var(--ac-text-secondary);
+  --ac-chip-text-selected: var(--ac-text-brand-primary);
+  --ac-toggle-track-on: var(--ac-surface-brand-primary);
+  --ac-toggle-track-off: var(--ac-surface-neutral-second);
+  --ac-toggle-thumb: var(--ac-white-0);
+  --ac-input-surface: var(--ac-white-100);
+  --ac-input-stroke-default: var(--ac-stroke-neutral-tertiary);
+  --ac-input-stroke-focus: var(--ac-stroke-brand-primary);
+  --ac-input-text: var(--ac-text-primary);
+  --ac-input-placeholder: var(--ac-text-placeholder);
+  --ac-option-card-surface: var(--ac-white-100);
+  --ac-option-card-surface-selected: var(--ac-surface-brand-secondary);
+  --ac-option-card-stroke-default: var(--ac-stroke-neutral-tertiary);
+  --ac-option-card-stroke-selected: var(--ac-stroke-brand-primary);
+  --ac-option-card-text: var(--ac-text-primary);
+  --ac-progress-track: var(--ac-white-100);
+  --ac-progress-fill: var(--ac-surface-brand-primary);
+  --ac-status-pill-surface: var(--ac-white-100);
+  --ac-status-pill-stroke: var(--ac-stroke-brand-primary);
+  --ac-status-pill-dot: var(--ac-surface-brand-primary);
+  --ac-status-pill-text: var(--ac-text-secondary);
+  --ac-signature-pad-surface: var(--ac-white-100);
+  --ac-signature-pad-ink: var(--ac-text-primary);
+  --ac-mission-preview-surface: var(--ac-surface-neutral-inverse);
+  --ac-mission-preview-text: var(--ac-white-0);
+  --ac-mission-preview-accent: var(--ac-text-brand-primary);
+  --ac-bottom-sheet-surface: var(--ac-white-100);
+  --ac-bottom-sheet-handle: var(--ac-stroke-neutral-bottom-sheet);
+  --ac-stepper-surface: var(--ac-white-200);
+}
+
+/* text-style, effect */
+.ac-heading-h1 { font: 700 40px/50px Quicksand; letter-spacing: 0.5px; }
+.ac-heading-h2 { font: 700 34px/40px Quicksand; letter-spacing: 0.5px; }
+.ac-heading-h3 { font: 700 28px/34px Quicksand; letter-spacing: 0.5px; }
+.ac-heading-h4 { font: 700 24px/30px Quicksand; letter-spacing: 0.5px; }
+.ac-heading-h5 { font: 700 20px/24px Quicksand; letter-spacing: 0.5px; }
+.ac-heading-h6 { font: 700 16px/20px Quicksand; letter-spacing: 0.5px; }
+.ac-heading-h6-body { font: 700 16px/24px Quicksand; letter-spacing: 0px; }
+.ac-heading-h7 { font: 700 14px/20px Quicksand; letter-spacing: 0.5px; }
+.ac-body-b1 { font: 500 36px/40px Quicksand; letter-spacing: 0.5px; }
+.ac-body-b2 { font: 500 24px/34px Quicksand; letter-spacing: 0px; }
+.ac-body-b3 { font: 500 20px/30px Quicksand; letter-spacing: 0px; }
+.ac-body-b18 { font: 500 18px/26px Quicksand; letter-spacing: 0px; }
+.ac-body-b4 { font: 500 16px/24px Quicksand; letter-spacing: 0px; }
+.ac-body-b5 { font: 500 14px/20px Quicksand; letter-spacing: 0px; }
+.ac-body-b6 { font: 500 12px/18px Quicksand; letter-spacing: 0px; }
+.ac-body-b7 { font: 500 11px/16px Quicksand; letter-spacing: 0.5px; }
+.ac-body-b8 { font: 400 10px/14px "SF Pro"; letter-spacing: 0px; }
+.ac-label-l0 { font: 600 36px/40px Quicksand; letter-spacing: 0px; }
+.ac-label-l1 { font: 600 32px/40px Quicksand; letter-spacing: 0px; }
+.ac-label-l2 { font: 600 24px/34px Quicksand; letter-spacing: 0px; }
+.ac-label-l3 { font: 600 20px/30px Quicksand; letter-spacing: 0px; }
+.ac-label-l18 { font: 600 18px/26px Quicksand; letter-spacing: 0px; }
+.ac-label-l4 { font: 600 16px/24px Quicksand; letter-spacing: 0px; }
+.ac-label-l5 { font: 600 14px/20px Quicksand; letter-spacing: 0px; }
+.ac-label-l6 { font: 600 12px/18px Quicksand; letter-spacing: 0px; }
+.ac-label-l7 { font: 600 11px/16px Quicksand; letter-spacing: 0px; }
+.ac-label-l8 { font: 600 10px/14px Quicksand; letter-spacing: 0px; }
+.ac-button-sm16 { font: 600 16px/24px Quicksand; letter-spacing: 0px; }
+.ac-button-md14 { font: 600 14px/20px Quicksand; letter-spacing: 0px; }
+.ac-custom-size54 { font: 700 54px/72px Quicksand; letter-spacing: 0px; }
+.ac-custom-size72 { font: 700 72px/96px Quicksand; letter-spacing: 0px; }
+.ac-custom-size90 { font: 700 90px/108px Quicksand; letter-spacing: 0px; }
+.ac-effect-card { box-shadow: inset 0px 0px 20px 2px #ffffffd9; backdrop-filter: blur(12px); }
+.ac-effect-dropdown { box-shadow: inset 0px 0px 30px 8px #ffffffd9, 0px 0px 32px 0px #78716c66; backdrop-filter: blur(12px); }
+.ac-effect-card-onboarding { box-shadow: 0px 4px 16px 0px #0000000f, 0px -4px 16px 0px #0000000f; }
